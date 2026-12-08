@@ -57,10 +57,12 @@ Perfilar a los clientes, detectar comportamientos atípicos y segmentarlos por n
 ```
 README.md
 requirements.txt
-ConnectaTel_Analisis_Clientes.ipynb
-plans.csv
-users_latam.csv
-usage.csv
+data/
+    plans.csv
+    users_latam.csv
+    usage.csv
+notebooks/
+    ConnectaTel_Analisis_Clientes.ipynb
 ```
 
 ## Autor
